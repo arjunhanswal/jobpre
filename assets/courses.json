@@ -1,0 +1,31 @@
+[
+    {
+      "title": "Swift Developer",
+      "emoji": "🍎",
+      "color": "purple",
+      "description": "30 Days Swift Interview Plan",
+      "fileName": "swift_beginner_topics.json"
+    },
+    {
+      "title": "Flutter Developer",
+      "emoji": "💙",
+      "color": "blue",
+      "description": "30 Days Flutter Interview Plan",
+      "fileName": "flutter_beginner_topics.json"
+    },
+    {
+      "title": "Backend Developer",
+      "emoji": "☁️",
+      "color": "indigo",
+      "description": "Master Core Backend Concepts",
+      "fileName": "backend_topics.json"
+    },
+    {
+      "title": "HR Interview",
+      "emoji": "💬",
+      "color": "orange",
+      "description": "Practice Behavioral & HR Questions",
+      "fileName": "hr_topics.json"
+    }
+  ]
+  

@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Variables and Constants",
+    "description": "Learn how to declare and use variables in Swift.",
+    "definition": "Variables are used to store data that can change during program execution.",
+    "codeSnippet": "var name = \"John\"\nlet age = 25",
+    "realExample": "You might use a variable to track a player’s score in a game.",
+    "question": "What is the difference between var and let in Swift?",
+    "answer": "'var' allows value modification while 'let' defines constants that can’t change.",
+    "videoUrl": "https://www.youtube.com/watch?v=example"
+  }
+]
